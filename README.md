@@ -18,7 +18,7 @@ File sock uses python to make a TCP socket server that listens for incoming conn
 
 ## Add to path
 ```
-setx /M PATH "%PATH% C:\Users\username\\FileSock\filesock.exe"
+setx /M PATH "%PATH% C:\Users\username\\FileSock\"
 ```
 
 ```
