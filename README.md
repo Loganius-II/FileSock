@@ -16,6 +16,14 @@ File sock uses python to make a TCP socket server that listens for incoming conn
    python filesock.py client -f './banana.png'
    ```
 
+## Add to path
+```
+setx /M PATH "%PATH% C:\Users\username\\FileSock\filesock.exe"
+```
+
+```
+filesock -h
+```
 
 ### For more options, run:
 ```
